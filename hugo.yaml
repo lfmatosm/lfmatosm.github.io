@@ -1,0 +1,62 @@
+baseURL: https://lfmatosm.github.io/
+locale: en-us
+title: Luiz Matos
+theme: PaperMod
+
+enableRobotsTXT: true
+mainSections: [posts]
+
+pagination:
+  pagerSize: 10
+
+menu:
+  main:
+    - name: About
+      url: about/
+      weight: 1
+    - name: Posts
+      url: posts/
+      weight: 2
+    - name: Archive
+      url: archives/
+      weight: 3
+    - name: FAQ
+      url: faq/
+      weight: 4
+    - name: CV
+      url: docs/uploads/resume_en_v1.pdf
+      weight: 5
+
+params:
+  env: production
+  author: Luiz Matos
+  description: "Luiz Matos — software engineer"
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+
+  profileMode:
+    enabled: true
+    title: Luiz Matos
+    subtitle: "Hello there! I’m a software engineer. I love building systems, focusing on maintainability, efficiency and scalability. My main interests in computer science are software engineering, algorithms and data structures, distributed systems, programming languages and machine learning."
+    imageUrl: images/profile.png
+    imageTitle: Luiz Matos
+    buttons:
+      - name: Posts
+        url: posts/
+      - name: CV
+        url: docs/uploads/resume_en_v1.pdf
+
+  socialIcons:
+    - name: linkedin
+      url: "https://www.linkedin.com/in/lfmtsml/"
+    - name: github
+      url: "https://github.com/lfmatosm"
+    - name: email
+      url: "mailto:lfmtsml@gmail.com"
+    - name: googlescholar
+      url: "https://scholar.google.com/citations?user=nAM9TysAAAAJ"
+    - name: cv
+      url: "/docs/uploads/resume_en_v1.pdf"
